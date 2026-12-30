@@ -284,7 +284,7 @@ isVideoHDRSupportSetFreq=0x3
 #0x3:    ChiThermalLevelThermalHurt
 #0x4:    ChiThermalLevelMid             //default
 #0x5:    ChiThermalLevelHigh            //means only use third party FD
-FDAlgorithmShiftThreshold=0x4
+FDAlgorithmShiftThreshold=0x0
 
 #systrace
 traceGroupsEnable=0x100c0
